@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+@layer utilities{
+  .bg-gradient {
+    background: linear-gradient(22deg,rgba(2, 0, 36, 1) 49%, rgba(15, 15, 77, 1) 72%);
+  }
+}
+
+@theme {
+  --breakpoint-3xl: 120rem;
+}
