@@ -1,5 +1,5 @@
-import { FaNode, FaRobot, FaLink, FaPython, FaRecycle, FaUserGraduate, FaGitAlt, FaShieldAlt, FaEye, FaReact, FaShoppingBasket } from "react-icons/fa";
-import { SiArduino, SiMongodb, SiNextdotjs, SiHono, SiCloudflare, SiPostgresql, SiExpo, SiSupabase, SiTypescript } from "react-icons/si";
+import { FaNode, FaRobot, FaLink, FaPython, FaRecycle, FaUserGraduate, FaGitAlt, FaShieldAlt, FaEye, FaReact, FaShoppingBasket, FaFileAlt } from "react-icons/fa";
+import { SiArduino, SiMongodb, SiNextdotjs, SiHono, SiCloudflare, SiPostgresql, SiExpo, SiSupabase, SiTypescript, SiTailwindcss, SiExpress, SiMysql } from "react-icons/si";
 import type { project } from "./types/project.js";
 
 export const ProjectData: project[] = [
@@ -58,6 +58,25 @@ export const ProjectData: project[] = [
       { name: "TypeScript", icon: SiTypescript },
       { name: "Supabase", icon: SiSupabase },
       { name: "PostGIS", icon: SiPostgresql },
+    ],
+  },
+  {
+    project_id: 5,
+    project_title: "Plainfit",
+    project_tag: "Web App · AI Resume Builder",
+    project_description:
+      "A resume builder that creates clean resumes applicant tracking systems can read. Match a resume to a job post, get AI writing help and download it as a PDF, with or without an account.",
+    project_github: "https://github.com/Mrcoder1915/Resume-generator",
+    project_image: "/plainfit.png",
+    highlights: ["ATS-friendly PDF export", "Job post matching", "AI writing help", "Guest mode & account sync"],
+    icon: FaFileAlt,
+    accent: "from-lime-300 via-slate-600 to-slate-900",
+    technology: [
+      { name: "React", icon: FaReact },
+      { name: "Tailwind CSS", icon: SiTailwindcss },
+      { name: "Node.js", icon: FaNode },
+      { name: "Express", icon: SiExpress },
+      { name: "MySQL", icon: SiMysql },
     ],
   },
   {
