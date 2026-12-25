@@ -1,5 +1,5 @@
-import { FaNode, FaRobot, FaLink, FaPython, FaRecycle, FaUserGraduate, FaGitAlt, FaShieldAlt, FaEye } from "react-icons/fa";
-import { SiArduino, SiMongodb, SiNextdotjs, SiHono, SiCloudflare, SiPostgresql } from "react-icons/si";
+import { FaNode, FaRobot, FaLink, FaPython, FaRecycle, FaUserGraduate, FaGitAlt, FaShieldAlt, FaEye, FaReact, FaShoppingBasket } from "react-icons/fa";
+import { SiArduino, SiMongodb, SiNextdotjs, SiHono, SiCloudflare, SiPostgresql, SiExpo, SiSupabase, SiTypescript } from "react-icons/si";
 import type { project } from "./types/project.js";
 
 export const ProjectData: project[] = [
@@ -39,6 +39,25 @@ export const ProjectData: project[] = [
       { name: "Python", icon: FaPython },
       { name: "YOLO", icon: FaEye },
       { name: "Recycling", icon: FaRecycle },
+    ],
+  },
+  {
+    project_id: 4,
+    project_title: "Presyo",
+    project_tag: "Mobile App · React Native",
+    project_description:
+      "A mobile app that shows daily palengke prices by city and municipality in the Philippines, combining the Department of Agriculture's published prices with reports from people at the market. Available in Tagalog and English, and built for budget Android phones and patchy data.",
+    project_github: "https://github.com/Mrcoder1915/Presyo",
+    project_screenshots: ["/presyo/prices.png", "/presyo/reference.png", "/presyo/towns.png"],
+    highlights: ["Location-based prices", "Offline support", "Price reports with photo proof", "Tagalog & English"],
+    icon: FaShoppingBasket,
+    accent: "from-lime-500 via-green-600 to-emerald-700",
+    technology: [
+      { name: "React Native", icon: FaReact },
+      { name: "Expo", icon: SiExpo },
+      { name: "TypeScript", icon: SiTypescript },
+      { name: "Supabase", icon: SiSupabase },
+      { name: "PostGIS", icon: SiPostgresql },
     ],
   },
   {

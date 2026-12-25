@@ -9,6 +9,7 @@ export type project = {
   project_link_label?: string;
   project_github?: string;
   project_image?: string;
+  project_screenshots?: string[]; // portrait phone screens, shown side by side
   highlights: string[];
   icon: IconType;
   accent: string; // tailwind gradient classes

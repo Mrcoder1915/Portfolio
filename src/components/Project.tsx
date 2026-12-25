@@ -24,7 +24,18 @@ const Project = () => {
               <div
                 className={`relative h-40 sm:h-48 md:h-64 bg-gradient-to-br ${p.accent} flex items-center justify-center overflow-hidden`}
               >
-                {p.project_image ? (
+                {p.project_screenshots ? (
+                  <div className="absolute inset-x-0 top-12 bottom-0 flex justify-center items-start gap-3 sm:gap-6 px-4">
+                    {p.project_screenshots.map((src, n) => (
+                      <img
+                        key={src}
+                        src={src}
+                        alt={`${p.project_title} screenshot ${n + 1}`}
+                        className="w-1/4 max-w-44 rounded-t-xl shadow-2xl transition-transform duration-500 group-hover:-translate-y-2"
+                      />
+                    ))}
+                  </div>
+                ) : p.project_image ? (
                   <img
                     src={p.project_image}
                     alt={`${p.project_title} screenshot`}
